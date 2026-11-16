@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @sekzerd
-- 👀 I’m interested in JavaScript
-- 🌱 I’m currently learning JavaScript
+- 👀 I’m interested in Rust
+- 🌱 I’m currently learning Rust
 
 <!---
 sekzerd/sekzerd is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.

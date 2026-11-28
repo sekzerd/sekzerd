@@ -34,9 +34,9 @@ Systems programmer with a focus on Windows. I mostly write low-level tooling in 
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [gohid_win](https://github.com/sekzerd/gohid_win) | Windows USB HID library: calls `setupapi.dll` / `hid.dll` through the syscall package only — no driver, no third-party library, no source to compile | Go |
-| [rshid_win](https://github.com/sekzerd/rshid_win) | Rust port of the above, talking to the Windows HID stack directly | Rust |
-| [vhid_win](https://github.com/sekzerd/vhid_win) | V language version of the same interface, using V's `dl` module (`LoadLibraryW` + `GetProcAddress`) to reach system DLLs | V |
+| [gohid_win](https://pkg.go.dev/github.com/sekzerd/gohid_win) | Windows USB HID library: calls `setupapi.dll` / `hid.dll` through the syscall package only — no driver, no third-party library, no source to compile | Go |
+| [rshid_win](https://crates.io/crates/rshid_win) | Rust port of the above, talking to the Windows HID stack directly | Rust |
+| [vhid_win](https://vpm.vlang.io/packages/sekzerd.vhidwin) | V language version of the same interface, using V's `dl` module (`LoadLibraryW` + `GetProcAddress`) to reach system DLLs | V |
 | [hid-deviceinfo](https://github.com/sekzerd/hid-deviceinfo) | Small Windows tool for inspecting USB HID devices, Qt Quick / QML, following the Fluent 2 design system | C++, QML |
 
 ### 🧰 Tools

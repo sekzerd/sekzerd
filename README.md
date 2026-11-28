@@ -80,9 +80,4 @@ Systems programmer with a focus on Windows. I mostly write low-level tooling in 
 - **Talk to the system directly**: HID, DLLs, handles — skip the abstraction layer when you can
 - **Simple over clever**: `Simple is better.`
 
----
-
-## By the numbers
-
-GitHub account created 2016-01-26 · 25 public repos (20 original / 5 forks) · 6 public gists
 

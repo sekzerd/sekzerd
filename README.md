@@ -86,4 +86,3 @@ Systems programmer with a focus on Windows. I mostly write low-level tooling in 
 
 GitHub account created 2016-01-26 · 25 public repos (20 original / 5 forks) · 6 public gists
 
-<sub>This README was generated from public GitHub data as of 2026-11-28.</sub>

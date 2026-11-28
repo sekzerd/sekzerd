@@ -7,7 +7,7 @@ Systems programmer with a focus on Windows. I mostly write low-level tooling in 
 - 🔭 Currently maintaining [vola-agent](https://github.com/VolaAI/vola-agent) under the **VolaAI** org — a local AI agent written in Rust
 - 🧩 Also building Zed extensions: a [hex editor](https://github.com/sekzerd/zed-hex-editor) and a [FIM completion proxy](https://github.com/sekzerd/zed-fim-shim)
 - 🔌 The same Windows HID interface, written three times: [Go](https://github.com/sekzerd/gohid_win) / [Rust](https://github.com/sekzerd/rshid_win) / [V](https://github.com/sekzerd/vhid_win)
-- 🌱 Following the V language and nsh native UI
+- 🌱 Following the [V language](https://vlang.io/) and [nsh native UI](https://nsh.dev/)
 
 ---
 

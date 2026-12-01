@@ -1,4 +1,4 @@
-# Hi, I'm Richard Su 👋
+# Hi, I'm Richard Su
 
 > Simple is better.
 

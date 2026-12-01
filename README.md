@@ -1,6 +1,6 @@
 # Hi, I'm Richard Su
 
-> Simple is better.
+> Simple is powerful.
 
 Systems programmer with a focus on Windows. I mostly write low-level tooling in **Rust** and **C++**: USB HID libraries, single-file packers, editor extensions, local AI agents. I like zero runtime dependencies, calling system DLLs directly, and squeezing complicated things into one small executable.
 
@@ -78,6 +78,6 @@ Systems programmer with a focus on Windows. I mostly write low-level tooling in 
 - **One less dependency is one less problem**: prefer the standard library and the Win32 API; when third-party code is unavoidable, vendor it and compile it in statically
 - **Single executable**: easy to distribute, works out of the box, leaves nothing behind on the user's machine
 - **Talk to the system directly**: HID, DLLs, handles — skip the abstraction layer when you can
-- **Simple over clever**: `Simple is better.`
+- **Simple over clever**: `Simple is powerful.`
 
 

@@ -15,7 +15,7 @@ Systems programmer with a focus on Windows. I mostly write low-level tooling in 
 
 | Organization | Role | Public repos |
 | --- | --- | --- |
-| [VolaAI](https://github.com/VolaAI) | I created it and lead its development (created 2026-11-23) | [vola-agent](https://github.com/VolaAI/vola-agent) |
+| [VolaAI](https://github.com/VolaAI) | I created it and lead its development | [vola-agent](https://github.com/VolaAI/vola-agent) |
 
 > Note: the GitHub API returns an empty public org list — VolaAI has no public member roster, so the membership is hidden. The commits and releases on vola-agent are pushed from my side.
 

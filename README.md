@@ -1,4 +1,4 @@
-# Hi, I'm Richard Su
+# Hi, I'm richard su
 
 > Simple is powerful.
 

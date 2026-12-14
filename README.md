@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=900&color=58A6FF&center=true&vCenter=true&width=620&height=42&lines=Simple+is+powerful." alt="Simple is powerful." />
 
 **Hi I'm richard su. A coder liking Rust, C++, Go, V**
 

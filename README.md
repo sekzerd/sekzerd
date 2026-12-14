@@ -1,7 +1,7 @@
 <div align="center">
 
 
-**Hi I'm richard su. A coder liking Rust, C++, Go, V**
+**Hi I'm Richard Su. A coder liking Rust, C++, Go, V**
 
 USB HID stacks · single-exe packers · Windows shell and task-manager UIs · editor tooling · local agents
 

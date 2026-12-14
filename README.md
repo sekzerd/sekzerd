@@ -28,7 +28,7 @@ One rule runs through everything below: **talk to the system, ship one small bin
 
 | Layer | Projects | What is shared between them |
 | --- | --- | --- |
-| 🔌 **USB HID** | [`hidpp`](https://github.com/sekzerd/hidpp) · [`gohid_win`](https://github.com/gohid-libs/gohid_win) · [`rshid_win`](https://github.com/sekzerd/rshid_win) · [`vhid_win`](https://github.com/sekzerd/vhid_win) · [`hid-deviceinfo`](https://github.com/sekzerd/hid-deviceinfo) | the same Win32 HID contract, written in four languages |
+| 🔌 **USB HID** | [`hidpp`](https://github.com/sekzerd/hidpp) · [`gohid_win`](https://github.com/gohid-libs/gohid_win) · [`hidrs`](https://github.com/sekzerd/hidrs) · [`vhid_win`](https://github.com/sekzerd/vhid_win) · [`hid-deviceinfo`](https://github.com/sekzerd/hid-deviceinfo) | the same Win32 HID contract, written in four languages |
 | 🪟 **Windows UI** | `KerneTile` + KTUI → [`KTaskManager`](https://github.com/sekzerd/KTaskManager) · `gpui-kit` → [`RTaskManager`](https://github.com/sekzerd/RTaskManager) | one Task Manager UX, two rendering engines |
 | ✍️ **Editor tooling** | [`zed-hex-editor`](https://github.com/sekzerd/zed-hex-editor) · [`zed-fim-shim`](https://github.com/sekzerd/zed-fim-shim) · [`vize-fmt-bridge`](https://github.com/sekzerd/vize-fmt-bridge) | Zed's extension surface, bent into doing byte work and FIM |
 | 🤖 **Local agents** | [`vola-agent`](https://github.com/VolaAI/vola-agent) · [`mcp`](https://github.com/sekzerd/mcp) | local models, MCP tools, SQLite memory |
